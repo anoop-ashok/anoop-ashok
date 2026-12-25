@@ -1,6 +1,6 @@
 Hi there 👋
 
-I am Anoop. MERN/MEAN stack developer with a specialization in Frontend and Backend development.
+I am Anoop. Full-Stack developer with a specialization in Frontend and Backend development.
 Full-Stack Web Developer having more than 14 years Frontend development experience.
 Microsoft certified professional in Programming in HTML5 with JavaScript and CSS3.
 
